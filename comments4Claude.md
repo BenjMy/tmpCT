@@ -81,3 +81,12 @@ Status: current deck = 46 slides; many are still template skeletons (generic tit
 
 ### Section 4 (old p.69-73): all integrated (slides 42-46)
 - (pending commit) Slide 30 LINE 1 intro filled from old p.39-40 (policy framework x4, policy support, photo).
+
+## Checks to run after every change (python3 -I tools/check_deck.py "CT2026 – Slides BM.pptx")
+- Top section pills: the active pill matches the slide's section (recall of the plan).
+- Bottom sub-pills (R/A/D, L1.x...) highlight the current sub-section.
+- Footer text and page number correct and in sequence on every slide.
+- Outline (slide 2) and section dividers list the same wording as the actual slide titles.
+- All text in English; no leftover template placeholders ([...], "Title of the slide", "XX").
+- Render every new slide to an image and look at it (overflow, alignment) before pushing.
+- Last audit: numbering, footers and top pills OK on all slides; outline/divider section 4 entries fixed (EN, same titles). Remaining check findings = template placeholders still to fill (slides 7, 12, 13, 17-20, ...).
