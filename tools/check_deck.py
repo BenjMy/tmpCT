@@ -6,7 +6,7 @@ import sys
 from pptx import Presentation
 from pptx.oxml.ns import qn
 
-SECTION_START = {3: 1, 14: 2, 29: 3, 42: 4}   # divider slide -> section number
+DIVIDER_LABELS = {"01": 1, "02": 2, "03": 3, "04": 4}   # a divider slide carries its "0N" label
 FOOTER = "B. MARY - Concurso Oposición 2026"
 NO_NUMBER = {1}                                  # title slide (last slide is checked below)
 SPANISH = re.compile(r"Integración|Financiación|Red de|Gracias|atención|Objetivos|Línea|LINEA", re.I)
@@ -26,13 +26,14 @@ def main(path):
     prs = Presentation(path)
     slides = list(prs.slides)
     last, section, problems = len(slides), 0, []
+    dividers = {i: DIVIDER_LABELS[t] for i, s in enumerate(slides, 1) for t in texts(s) if t in DIVIDER_LABELS}
     for i, s in enumerate(slides, 1):
-        section = SECTION_START.get(i, section)
+        section = dividers.get(i, section)
         nav = [sh for sh in s.shapes if sh.top == 177800 and sh.has_text_frame and sh.text_frame.text.strip()]
         active = [sh.text_frame.text.strip()[0] for sh in nav if fill(sh) == "1F5FA8"]
         if nav and active != [str(section)]:
             problems.append((i, f"top pill active {active}, expected section {section}"))
-        if i not in SECTION_START and 2 < i < last and not nav:
+        if i not in dividers and 2 < i < last and not nav:
             problems.append((i, "no section pills"))
         if i not in NO_NUMBER and i != last:
             num = [sh.text_frame.text.strip() for sh in s.shapes if sh.has_text_frame and sh.left == 10414000 and sh.top == 6395740]
@@ -43,8 +44,8 @@ def main(path):
             if t == FOOTER: continue
             if SPANISH.search(t): problems.append((i, f"Spanish text: {t[:50]!r}"))
             if PLACEHOLDER.search(t): problems.append((i, f"placeholder: {t[:50]!r}"))
-    titles = {t for n, s in enumerate(slides, 1) if n not in (2, 42) for t in texts(s)}
-    for i in (2, 42):                                   # outline and section 4 divider list the section 4 slides
+    titles = {t for n, s in enumerate(slides, 1) if n != 2 and dividers.get(n) != 4 for t in texts(s)}
+    for i in (2, next(k for k, v in dividers.items() if v == 4)):                                   # outline and section 4 divider list the section 4 slides
         for t in texts(slides[i - 1]):
             if t in ("Long-term observatories", "AI strategies", "Integration within the CSIC strategy"):
                 if not any(x.startswith(t) for x in titles):
