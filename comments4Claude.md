@@ -74,7 +74,7 @@ Status: current deck = 46 slides; many are still template skeletons (generic tit
 
 ### Section 3: Future directions (old p.38-68)
 - [ ] p.38 overview of the four lines (current slide 29 is a divider only)
-- Line 1 (p.39-47): [x] p.39 intro filled (slide 30: 4 policies, policy support, field photo); [x] p.40 objectives and methods (slide 32 L1.1 filled), [ ] p.41-43 strategic use of biochar (La Poveda long-term trial, flux tool), [ ] p.44-45 root and subsoil carbon, [ ] p.46 collaborators, [ ] p.47 funding. Current: skeletons 32-35 (L1.1-L1.4)
+- Line 1 (p.39-47): [x] p.39 intro filled (slide 30: 4 policies, policy support, field photo); [x] p.40 objectives and methods (slide 32 L1.1 filled), [x] p.41 biochar current state/methods/field sites (slide 33 L1.2; photo + CARESOIL logo brought in), [ ] p.42 long-term trial conventional vs geophysics route, [ ] p.43 flux tool, [ ] p.44-45 root and subsoil carbon, [ ] p.46 collaborators, [ ] p.47 funding. Current: skeletons 32-35 (L1.1-L1.4)
 - Line 2 (p.48-54): [ ] p.49 objectives and questions, [ ] p.50 soil health monitoring, [ ] p.51 quantifying microbial activity, [ ] p.52 microbial activity: 2 pathways, [ ] p.53 collaborators, [ ] p.54 funding. Current: intro + slide 37 only
 - Line 3 (p.55-61): [ ] p.56 objectives, [ ] p.57 uncertainties vs scale, [ ] p.58 pore scale to ecosystem, [ ] p.59 fast and extensive data (UAV, tractor, Tech4Agro), [ ] p.60 collaborators, [ ] p.61 funding. Current: intro + slide 39 only
 - Line 4 (p.62-68): [ ] p.63 objectives, [ ] p.64 connecting the pieces SPAC + SOM (pyTSEB), [ ] p.65 FAIR data (APIs, STAC), [ ] p.66 data assimilation feeds SOM predictions, [ ] p.67 networks, [ ] p.68 funding. Current: intro + slide 41 only
@@ -91,3 +91,4 @@ Status: current deck = 46 slides; many are still template skeletons (generic tit
 - Render every new slide to an image and look at it (overflow, alignment) before pushing.
 - Last audit: numbering, footers and top pills OK on all slides; outline/divider section 4 entries fixed (EN, same titles). Remaining check findings = template placeholders still to fill (slides 7, 12, 13, 17-20, ...).
 - Slide 32 L1.1 Objectives filled from old p.40 (2 avenues -> responses, policy support). Working mode: one slide at a time, Ben validates each; images from the old deck are brought in slide by slide.
+- Slide 33 L1.2 Methodology filled from old p.41 (current state > methods > outcome as native shapes; field sites; refs Picca 2025, Panettieri 2022; photo + CARESOIL logo from old deck). To check: wording of 'current state' (old text was ambiguous), photo is the Picca rooftop one.
