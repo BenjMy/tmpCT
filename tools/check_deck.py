@@ -43,11 +43,11 @@ def main(path):
             if t == FOOTER: continue
             if SPANISH.search(t): problems.append((i, f"Spanish text: {t[:50]!r}"))
             if PLACEHOLDER.search(t): problems.append((i, f"placeholder: {t[:50]!r}"))
-    titles = {t for s in slides for t in texts(s)}
+    titles = {t for n, s in enumerate(slides, 1) if n not in (2, 42) for t in texts(s)}
     for i in (2, 42):                                   # outline and section 4 divider list the section 4 slides
         for t in texts(slides[i - 1]):
             if t in ("Long-term observatories", "AI strategies", "Integration within the CSIC strategy"):
-                if not any(x.startswith(t) for x in titles - {t}):
+                if not any(x.startswith(t) for x in titles):
                     problems.append((i, f"entry {t!r} matches no slide title"))
     for i, msg in problems: print(f"slide {i}: {msg}")
     print(f"{len(problems)} problem(s) in {last} slides")
