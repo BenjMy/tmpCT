@@ -22,3 +22,10 @@ Commit as me as author. You can push.
 - You can make suggestion of improvements/english etc...
 - Ask me if you need anything
 - I can upload figures if you need to this repo if it ease the process
+
+## Design rules for slides (Claude must follow)
+- Reuse the template styles already in the deck (Inter font, same colours, nav pills, footer, page number). Do not invent new styles.
+- Quotes: always the template compact quote format (slide "The rise of Agrogeophysics"): italic centred quote in #1B2A41, then a 12 pt #52627A reference line "Author et al. Year, Journal". Same format on every slide.
+- Palette: CSIC blue (#1F5FA8, light #DBE8F7, text #174A85) + CSIC red (#AF071F, light tint #F9E1E5) + neutral greys (#EEF2F7, #52627A, #1B2A41). Used uniformly (blue = projects/grants, solid blue = milestones, red tint = transfer/impact, grey = withdrawn/not funded).
+- No shadows on shapes. Image placeholders: dashed grey box with "Add image here".
+- Shapes must stay editable (native boxes/arrows, no flattened pictures for diagrams).
