@@ -74,9 +74,10 @@ Status: current deck = 46 slides; many are still template skeletons (generic tit
 
 ### Section 3: Future directions (old p.38-68)
 - [ ] p.38 overview of the four lines (current slide 29 is a divider only)
-- Line 1 (p.39-47): [ ] p.40 objectives and methods, [ ] p.41-43 strategic use of biochar (La Poveda long-term trial, flux tool), [ ] p.44-45 root and subsoil carbon, [ ] p.46 collaborators, [ ] p.47 funding. Current: skeletons 32-35 (L1.1-L1.4)
+- Line 1 (p.39-47): [x] p.39 intro filled (slide 30: 4 policies, policy support, field photo); [ ] p.40 objectives and methods, [ ] p.41-43 strategic use of biochar (La Poveda long-term trial, flux tool), [ ] p.44-45 root and subsoil carbon, [ ] p.46 collaborators, [ ] p.47 funding. Current: skeletons 32-35 (L1.1-L1.4)
 - Line 2 (p.48-54): [ ] p.49 objectives and questions, [ ] p.50 soil health monitoring, [ ] p.51 quantifying microbial activity, [ ] p.52 microbial activity: 2 pathways, [ ] p.53 collaborators, [ ] p.54 funding. Current: intro + slide 37 only
 - Line 3 (p.55-61): [ ] p.56 objectives, [ ] p.57 uncertainties vs scale, [ ] p.58 pore scale to ecosystem, [ ] p.59 fast and extensive data (UAV, tractor, Tech4Agro), [ ] p.60 collaborators, [ ] p.61 funding. Current: intro + slide 39 only
 - Line 4 (p.62-68): [ ] p.63 objectives, [ ] p.64 connecting the pieces SPAC + SOM (pyTSEB), [ ] p.65 FAIR data (APIs, STAC), [ ] p.66 data assimilation feeds SOM predictions, [ ] p.67 networks, [ ] p.68 funding. Current: intro + slide 41 only
 
 ### Section 4 (old p.69-73): all integrated (slides 42-46)
+- (pending commit) Slide 30 LINE 1 intro filled from old p.39-40 (policy framework x4, policy support, photo).
