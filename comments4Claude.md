@@ -51,3 +51,32 @@ You can rephrase those punshline for more generic impactfull sentence
 - 2e834fb Section 4: slide 45 Integration within the CSIC strategy (figure placeholder + 2 punchlines).
 - 4b0132c Slide 46 thank-you with CSIC logo; open questions listed above.
 - 825bf6d Slide 43: ECZ / eLTER band (FR/DE contacts + geo4ECZ iLink); take-home shortened.
+
+## Missing from CT_MARY_SOM_v0_toREFACTOR.pdf (73 pages) to integrate (old page numbers = p.)
+Status: current deck = 46 slides; many are still template skeletons (generic titles/placeholder text) to fill from the old pages.
+
+### Section 1: State of the Art (old p.3-24)
+- [ ] p.3 intro text "soils as the largest terrestrial carbon reservoir" (current slide 3 divider only)
+- [ ] p.5 P1 Uncertainties (Lehmann & Kleber 2015), p.6 P2 Plants influence soil carbon (Fact 1/2), p.7 P3 Deep soil carbon: current slides 4-8 are generic skeletons
+- [ ] p.8 SOM quantification: methodologies overview (M1/M2/M3)
+- [ ] p.9 M1 Traditional approaches (field sampling, LUCAS)
+- [ ] p.10 M2 Modelling approaches (SoilR, CENTURY, RothC)
+- [ ] p.12 M3 Environmental geophysics and SOM (overview M3.1/M3.2/M3.3)
+- [ ] p.13-16 M3.1 Structural and dynamical soil analysis: observations in space, in time (Dimech 2022), model space, structural conceptual model
+- [ ] p.18-23 M3.3 Bio-hydro-geophysics (6): self-potential (Dumont 2026), complex conductivity, electrical double layer and bacterial cell (Kessouri 2019), sigma'' vs TOC, kaolin-biochar mixture. Only slide 13 is a counterpart
+- [ ] p.24 M3 Geophysics and SOM in a nutshell (uncertainty vs spatial scale)
+- done: p.11 timeline (slide 9), M3.1 workflow (slide 10), M3.2 equations (11-13, to check content)
+
+### Section 2: Contribution (old p.25-37)
+- [ ] p.25 Contribution intro: Agrogeophysics seminar 2026 "The rise of Agro-bio-geophysics", training and divulgation (Semana de la Ciencia)
+- done: p.26-27 roadmaps (slides 15-16)
+- [ ] p.28-37 content for skeleton slides 19-28: two pillars, C1 rise of agrogeophysics (pore, plant x2, farm, catchment x2 incl. carbon balance workflow), C2 reusable datasets/codes (pyTSEB), low-cost open-hardware (OhmPi)
+
+### Section 3: Future directions (old p.38-68)
+- [ ] p.38 overview of the four lines (current slide 29 is a divider only)
+- Line 1 (p.39-47): [ ] p.40 objectives and methods, [ ] p.41-43 strategic use of biochar (La Poveda long-term trial, flux tool), [ ] p.44-45 root and subsoil carbon, [ ] p.46 collaborators, [ ] p.47 funding. Current: skeletons 32-35 (L1.1-L1.4)
+- Line 2 (p.48-54): [ ] p.49 objectives and questions, [ ] p.50 soil health monitoring, [ ] p.51 quantifying microbial activity, [ ] p.52 microbial activity: 2 pathways, [ ] p.53 collaborators, [ ] p.54 funding. Current: intro + slide 37 only
+- Line 3 (p.55-61): [ ] p.56 objectives, [ ] p.57 uncertainties vs scale, [ ] p.58 pore scale to ecosystem, [ ] p.59 fast and extensive data (UAV, tractor, Tech4Agro), [ ] p.60 collaborators, [ ] p.61 funding. Current: intro + slide 39 only
+- Line 4 (p.62-68): [ ] p.63 objectives, [ ] p.64 connecting the pieces SPAC + SOM (pyTSEB), [ ] p.65 FAIR data (APIs, STAC), [ ] p.66 data assimilation feeds SOM predictions, [ ] p.67 networks, [ ] p.68 funding. Current: intro + slide 41 only
+
+### Section 4 (old p.69-73): all integrated (slides 42-46)
