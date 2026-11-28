@@ -40,3 +40,14 @@ You can rephrase those punshline for more generic impactfull sentence
 - Roadmap (15-16): confirm Padua 2016-20 and Berkeley 2020-22 dates; "iLink: geo4ECZ" milestone; take-home wording.
 - Line slides (31, 37, 39, 41): insert the quote sentences; check problem/methods drafts.
 - Logos (INRAE, UNIPD, LBNL, UCLouvain) not added: upload them to the repo if wanted.
+
+## Change log (kept up to date by Claude; slide numbers refer to the current pptx, 46 slides)
+- 90eb871 Geophysics timeline moved to first slide of M3 (slide 9); M3 order: 9 timeline, 10 M3.1 workflow, 11-13 M3.2 equations. Slide 10 workflow rebuilt as editable shapes/connectors (feedback label wording to confirm).
+- 60df8b8 Section 2: slide 15 "Early career roadmap", slide 16 "Roadmap in Spain: funding and transfer". Template shadows removed from new shapes.
+- 2df6e93 Line-of-research slides, one after each LINE intro: 31 (L1), 37 (L2), 39 (L3), 41 (L4).
+- ac564b4 Quotes switched to the template compact quote format; design rules (quote format, palette, no shadows, editable shapes) added to README.
+- f49a52c Section 4: slide 43 long-term observatories (3 levels, image placeholders).
+- b6f5c0d Section 4: slide 44 AI strategies (figure placeholder + 2 punchlines).
+- 2e834fb Section 4: slide 45 Integration within the CSIC strategy (figure placeholder + 2 punchlines).
+- 4b0132c Slide 46 thank-you with CSIC logo; open questions listed above.
+- 825bf6d Slide 43: ECZ / eLTER band (FR/DE contacts + geo4ECZ iLink); take-home shortened.
