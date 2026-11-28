@@ -6,6 +6,9 @@ Rules are: search for the official BOE rules for Escala de Científicos Titulare
 Puesto: Estrategias de conservación de la materia orgánica del suelo; Sistemas de producción, agronomía y agua
 See https://sede.csic.gob.es/tramites/convocatorias-de-personal/convocatoria/38140
 
+## About me
+https://github.com/BenjMy/myCareerBook
+
 
 ## Material
 - Slide presentation can be found in the github repo as well as in drive
