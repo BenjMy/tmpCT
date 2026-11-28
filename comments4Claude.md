@@ -92,3 +92,8 @@ Status: current deck = 46 slides; many are still template skeletons (generic tit
 - Last audit: numbering, footers and top pills OK on all slides; outline/divider section 4 entries fixed (EN, same titles). Remaining check findings = template placeholders still to fill (slides 7, 12, 13, 17-20, ...).
 - Slide 32 L1.1 Objectives filled from old p.40 (2 avenues -> responses, policy support). Working mode: one slide at a time, Ben validates each; images from the old deck are brought in slide by slide.
 - Slide 33 L1.2 Methodology filled from old p.41 (current state > methods > outcome as native shapes; field sites; refs Picca 2025, Panettieri 2022; photo + CARESOIL logo from old deck). To check: wording of 'current state' (old text was ambiguous), photo is the Picca rooftop one.
+
+## To do after the content is integrated (added by Ben, 28 Nov)
+- [ ] Critical review of EVERY slide for scientific content, judged against the position applied for (Científico Titular, CSIC): is the claim correct and sourced, does it show Ben's own contribution and independence, is the level right for the committee, is each slide needed?
+- [ ] Write the speech (speech/), slide by slide, in English.
+- [ ] TIME LIMIT: the full talk must not exceed 1 hour. Build a time budget per section (draft proposal to validate with Ben: intro 2 min, section 1 ~10, section 2 ~15, section 3 ~20, section 4 ~8, conclusion 2, margin 3) and a time per slide in the speech notes. At about 1 min per slide the deck must stay near 60 slides at most (currently 46, will grow to about 75 if all old pages are integrated): decide which slides to merge or cut.
