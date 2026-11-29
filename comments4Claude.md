@@ -127,3 +127,14 @@ Total saving about 13 slides: 68 - 13 = 55 plus section 1 growth, so about 58-60
 - Quotes on these slides replaced by plain citations: no verbatim quote was invented. Add exact quotes if wanted.
 - To check by Ben: wording of method lines for A1-A3.3, D2 (written from old slide titles and captions only), figure sizes (some tall figures are small), the arrow origin on the M3 overview oval (slide 12).
 - Still open: quote sentences (slides 41, 51, 59, 67), collaborator affiliations, speech update to the new numbering, critical scientific review, pastel restyle, cuts decision.
+
+## New to-dos from Ben (2026-11-29) — NOT IMPLEMENTED YET
+- [ ] Funding status colour: use green for the "Funded" status on all funding slides/tables (check against the palette rule, then update README).
+- [ ] "Policy support" box only on the FIRST slide of each new line of research (remove it from the later slides of the line).
+- [ ] Slide titles that start with a code "L*" (L1.1, L1.2, L2.3...): do not repeat "Line n" after the code (e.g. "L1.3 Line 1 · Network" becomes "L1.3 Network: international collaborators").
+- [ ] Figures: no white or dark backgrounds. Make backgrounds transparent (e.g. the old-deck figures with white or black fill, logos, the equation images) and recheck on the soft-grey cards.
+
+## Done 2026-11-29
+- [x] Quote sentences added (verbatim fragments from the abstracts/pages found online) on slides 41 (Picca et al. 2025), 51 (Atekwana et al. 2006), 59 (Peruzzo et al. 2024), 67 (Mary et al. 2023). Please check them against the papers: Picca quote comes from the ScienceDirect page of the paper; Mary 2023 quote is a short fragment of the abstract.
+- [x] Collaborator affiliations: Panettieri (ICA-CSIC, researcher, SAB group), Garré (ILVO, Belgium), Wu (Lawrence Berkeley National Laboratory), Jougnot (Sorbonne Université / CNRS, METIS). Positions not verified online are not stated.
+- [ ] Open: Kamal Aberkani affiliation (not found online, slide 48 says "Affiliation to confirm"); Jougnot and Garré positions.
