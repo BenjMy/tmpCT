@@ -57,20 +57,20 @@ Status: current deck = 46 slides; many are still template skeletons (generic tit
 
 ### Section 1: State of the Art (old p.3-24)
 - [ ] p.3 intro text "soils as the largest terrestrial carbon reservoir" (current slide 3 divider only)
-- [ ] p.5 P1 Uncertainties (Lehmann & Kleber 2015), p.6 P2 Plants influence soil carbon (Fact 1/2), p.7 P3 Deep soil carbon: current slides 4-8 are generic skeletons
-- [ ] p.8 SOM quantification: methodologies overview (M1/M2/M3)
-- [ ] p.9 M1 Traditional approaches (field sampling, LUCAS)
-- [ ] p.10 M2 Modelling approaches (SoilR, CENTURY, RothC)
-- [ ] p.12 M3 Environmental geophysics and SOM (overview M3.1/M3.2/M3.3)
-- [ ] p.13-16 M3.1 Structural and dynamical soil analysis: observations in space, in time (Dimech 2022), model space, structural conceptual model
-- [ ] p.18-23 M3.3 Bio-hydro-geophysics (6): self-potential (Dumont 2026), complex conductivity, electrical double layer and bacterial cell (Kessouri 2019), sigma'' vs TOC, kaolin-biochar mixture. Only slide 13 is a counterpart
-- [ ] p.24 M3 Geophysics and SOM in a nutshell (uncertainty vs spatial scale)
+- [x] p.5 P1 Uncertainties (Lehmann & Kleber 2015), p.6 P2 Plants influence soil carbon (Fact 1/2), p.7 P3 Deep soil carbon: current slides 4-8 are generic skeletons (done 2026-11-29)
+- [x] p.8 SOM quantification: methodologies overview (M1/M2/M3) (done 2026-11-29)
+- [x] p.9 M1 Traditional approaches (field sampling, LUCAS) (done 2026-11-29)
+- [x] p.10 M2 Modelling approaches (SoilR, CENTURY, RothC) (done 2026-11-29)
+- [x] p.12 M3 Environmental geophysics and SOM (overview M3.1/M3.2/M3.3) (done 2026-11-29)
+- [x] p.13-16 M3.1 Structural and dynamical soil analysis: observations in space, in time (Dimech 2022), model space, structural conceptual model (done 2026-11-29)
+- [x] p.18-23 M3.3 Bio-hydro-geophysics (6): self-potential (Dumont 2026), complex conductivity, electrical double layer and bacterial cell (Kessouri 2019), sigma'' vs TOC, kaolin-biochar mixture. Only slide 13 is a counterpart (done 2026-11-29)
+- [x] p.24 M3 Geophysics and SOM in a nutshell (uncertainty vs spatial scale) (done 2026-11-29)
 - done: p.11 timeline (slide 9), M3.1 workflow (slide 10), M3.2 equations (11-13, to check content)
 
 ### Section 2: Contribution (old p.25-37)
-- [ ] p.25 Contribution intro: Agrogeophysics seminar 2026 "The rise of Agro-bio-geophysics", training and divulgation (Semana de la Ciencia)
+- [x] p.25 Contribution intro: Agrogeophysics seminar 2026 "The rise of Agro-bio-geophysics", training and divulgation (Semana de la Ciencia) (done)
 - done: p.26-27 roadmaps (slides 15-16)
-- [ ] p.28-37 content for skeleton slides 19-28: two pillars, C1 rise of agrogeophysics (pore, plant x2, farm, catchment x2 incl. carbon balance workflow), C2 reusable datasets/codes (pyTSEB), low-cost open-hardware (OhmPi)
+- [x] p.28-37 content for skeleton slides 19-28: two pillars, C1 rise of agrogeophysics (pore, plant x2, farm, catchment x2 incl. carbon balance workflow), C2 reusable datasets/codes (pyTSEB), low-cost open-hardware (OhmPi) (done)
 
 ### Section 3: Future directions (old p.38-68)
 - [ ] p.38 overview of the four lines (current slide 29 is a divider only)
