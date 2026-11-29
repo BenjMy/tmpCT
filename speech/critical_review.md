@@ -90,3 +90,13 @@ Total about 13 slides, bringing the deck to 69; with the speech timing (45 min) 
 5. Why geophysics and not remote sensing or spectroscopy (NIR, MIR)?
 6. What exactly is *new* with respect to your previous groups (Padua, Berkeley, UCLouvain)?
 7. Which part of your plan depends on infrastructure you do not yet have?
+
+## 5. Update 2026-11-29: accuracy pass on the contribution slides (A1-D1)
+Checked against the abstracts (Biogeosciences 20, 4625; GJI ggag038; VZJ vzj2.20290; Remote Sensing 14, 6243). Statements that overreached were corrected:
+- **A1** (Iván 2026): the study is on four laboratory sand-montmorillonite mixtures (2-8 % clay, saturation 10-100 %, 0.05-0.7 S/m), aimed at arid soils. No organic matter. The SOM link is now stated as an argument (separate water, salt and clay first; clay surfaces stabilise mineral-associated SOM), not as a result.
+- **A2.1** (Mary 2023): ERT follows irrigation and, less, root water uptake; current-source imaging did not locate uptake; no carbon or microbe measurement. "Rhizosphere water potential controls σ" removed.
+- **A2.2** (Chou 2024): ERT-derived water content in an FAO-56 ET model, deficit versus full irrigation. No SOM.
+- **A3.1** (Carrera 2022): ERT and EMI, conservation versus conventional; the earlier "RDI" and "compaction" wording was not in the abstract and was removed.
+- **A3.2, A3.3**: shown as ongoing work or aim, not as results. CHECK with Ben: what is already published for GRWATER and for Olalla et al.
+- **D1**: CAGS (Zenodo 2022) replaces "Mary et al. 2018"; pyCATHY is on PyPI (v0.1.3) so "not yet published" was removed. Still CHECK: Ben's role in OhmPi (D2).
+New slides 73-74 (inputs/outputs; observation operator) use: Camporese et al. 2015 WRR (EnKF with ERT; H = forward ERT model; Archie), Viskari et al. 2020 GMD (EAKF state assimilation in Yasso15), Strobel et al. 2023 GRL and Delarue et al. 2025 GJI (σ″ and organic carbon). Hararuk et al. 2014 (Bayesian parameter optimisation of a land-model soil carbon module) is a candidate for parameter estimation; not yet cited on a slide.

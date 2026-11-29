@@ -153,7 +153,16 @@ Total saving about 13 slides: 68 - 13 = 55 plus section 1 growth, so about 58-60
 ## Change log 2026-11-29 (batch 4)
 - [x] SPAC-CRADLE confirmed FUNDED by Ben: caption on slide 49 corrected; the other slides already said Funded. Old "submitted" mention is obsolete.
 - [x] Palette proposals (A CSIC neutral, B soft blue + red tint, C warm rose + grey) with 4 sample slides each in `template/` (pptx + `palette_proposals_preview.png` + `README_palettes.md`). CSIC corporate colours: red #AF071F (Pantone 1807 C), grey #BCBDBE (Pantone 429 C), black; the CSIC manual defines no blue. Ben to choose, then I apply it deck-wide and update the README rule.
-- [x] Speech: `speech/speech_82_slides.md` (82 slides, 45 min of speaking time targeted, 15 min margin). Draft to rewrite in Ben's voice; the old speech files use the old numbering.
+- [x] Speech: `speech/speech_84_slides.md` (84 slides, oral rewrite with bridge sentences and a pronunciation list; replaces the 82-slide draft)
 - [x] The 8 remaining "Add image here" placeholders (Line intro/problem slides 43, 53, 61, 69) replaced by one larger figure each (reused from the line's own slides; they repeat figures already shown: candidates for cutting).
 - [x] L*.1 Objectives: boxes widened.
 - Figures not yet used from the old deck: logos MAX, EJP SOIL, PREPSOIL, eLTER (slides 77-79), book images of p.3, a few secondary figures of old p.14-16 and p.34. Tell me which to add.
+
+## Change log 2026-11-29 (batch 6)
+- [x] Accuracy pass on A1-D1 slides (32-38) against the papers' abstracts; wording corrected; details in `speech/critical_review.md` section 5.
+- [x] New slides 73 (inputs/outputs of SOM model and geophysics) and 74 (observation operator H = F∘M∘P, indirect and direct paths) before the data assimilation slide (75). Deck = 84 slides.
+- [x] Slide 71 rebuilt: pyTSEB, pyCATHY and SOM model as cards with inputs and outputs, geophysics and EO bands.
+- [x] Speech rewritten for oral delivery: `speech/speech_84_slides.md`.
+- [x] PDF refreshed from the pptx (`CT2026 – Slides BM.pdf`); regenerate after every change.
+- [ ] Ben to check: GRWATER and Olalla et al. status (A3.2, A3.3); Ben's role in OhmPi (D2); whether to cite Hararuk 2014 for parameter estimation on slide 74.
+- [ ] EJP SOIL logo still not placed; palette choice (A, B or C) still open.
