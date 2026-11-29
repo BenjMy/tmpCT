@@ -102,3 +102,4 @@ Status: current deck = 46 slides; many are still template skeletons (generic tit
 
 ## To do: visual tone (added by Ben, 29 Nov)
 - [ ] Use more pastel colours across the deck: less colour, more "serious" look (reduce solid CSIC-blue blocks and saturated red tags, favour soft tints and greys). Update the palette rule in README once decided.
+- Lines 2 and 3 filled (batch): intro slides (policies + figure/photo), objectives, topic slides, networks, funding. Line 2 = slides 40-47, Line 3 = slides 48-55 approx. Raster used for the uncertainty-vs-scale diagram (old p.57, slide 51), to rebuild natively if wanted. Collaborator affiliations marked [Affiliation, position] where the old deck said 'Title'. Take-home lines on objectives slides are my wording.
