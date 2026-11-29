@@ -140,3 +140,12 @@ Total saving about 13 slides: 68 - 13 = 55 plus section 1 growth, so about 58-60
 - [ ] Open: Kamal Aberkani affiliation (not found online, slide 48 says "Affiliation to confirm"); Jougnot and Garré positions.
 - [x] 2026-11-29 callouts too large for their text (e.g. M3.3 "Imaginary conductivity and TOC"): callout boxes on the new section 1-2 slides resized to their text and body text enlarged (14-18 pt). Check other slides (lines 1-4) for the same problem.
 - [x] 2026-11-29 callout/text-size pass on Line slides (40-78): text enlarged to fill under-used boxes (policy support, steps, method and stage cards, microbial pathway boxes, data-assimilation cards, FAIR methods); policy-support boxes shortened. Person and funding rows left as they are (text is centred, boxes sized for photos/logos).
+
+## Change log 2026-11-29 (batch 3, deck now 82 slides)
+- [x] Slide 2 outline: section 3 lists the four lines with shortened titles (L1 Conserve and enhance SOM, L2 Toward bio-geophysics, L3 Spatializing SOM stabilization, L4 Refining plant water and nutrient models); "5-year plan" added to section 4.
+- [x] Quick fixes: "L*.* Line n ·" removed from titles; Funded in green; policy support only on each line's intro slide (removed from L*.1 Objectives); transparent backgrounds on figures (59 + 5 pictures); broken footer-rule image link repaired on slides 54, 62, 70.
+- [x] New slides: "Why soil organic matter matters" (slide 4, quote Lal 2004 as written in the old deck), "Four lines of research" (slide 41), 5-year plan timeline (80) and indicators / risks / fallback (81). **The plan content is my draft from the deck's own content: please validate years, deliverables, indicators and risks.**
+- [x] Section 4 figures: observatories photos, CSIC AI strategy cover, GGII plan and Scientific Challenges 2030 covers.
+- [x] Single-item callouts: bullet removed; keywords in bold in callouts and take-homes (automatic dictionary, check the result); M2 callout now grey (existing approaches grey, geophysics blue); slide 9 callouts reduced; self-potential figure split in two panels and enlarged.
+- [ ] Take inspiration from the M3.1 workflow flowchart (cards + arrows) for other diagram-like slides (M3 overview, M1/M2 strengths and issues, nutshell).
+- [ ] L*.1 Objectives: blue boxes could be widened now that the policy box is gone.
