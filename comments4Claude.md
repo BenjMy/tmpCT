@@ -104,3 +104,8 @@ Status: current deck = 46 slides; many are still template skeletons (generic tit
 - [ ] Use more pastel colours across the deck: less colour, more "serious" look (reduce solid CSIC-blue blocks and saturated red tags, favour soft tints and greys). Update the palette rule in README once decided.
 - Lines 2 and 3 filled (batch): intro slides (policies + figure/photo), objectives, topic slides, networks, funding. Line 2 = slides 40-47, Line 3 = slides 48-55 approx. Raster used for the uncertainty-vs-scale diagram (old p.57, slide 51), to rebuild natively if wanted. Collaborator affiliations marked [Affiliation, position] where the old deck said 'Title'. Take-home lines on objectives slides are my wording.
 - Line 4 filled (batch): intro 56, objectives 58, connecting the pieces 59, FAIR data 60, data assimilation 61, network 62, funding 63. Deck = 68 slides. Remaining content gaps: section 1 (State of the Art, old p.3-24) and section 2 slides 19-28 content (old p.25, 28-37) and the Line 1-4 'my' slides' quotes.
+- Speech material started: speech/SOM_primer_and_innovation.md (SOM in 10 sentences, glossary, 8 innovation claims with proof slides, time budget, 10 improvement suggestions). Full slide-by-slide speech still to write after the deck is final.
+- Source inconsistency to resolve: SPAC-CRADLE is 'submitted as PI' on old p.45 (slide 37 caption) but 'Funded' on old p.47, 54, 61, 68 (slides 39, 47, 55, 63).
+
+## To do: readability of figures (added by Ben, 29 Nov)
+- [ ] Give pictures and figures more space on the slides (larger, fewer elements around them) so they are readable from the back of the room. Candidates: slides 36, 43, 44, 52, 53, 60, 65-67. Combine with the cuts decided for the time limit.
