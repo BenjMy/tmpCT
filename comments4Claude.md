@@ -120,3 +120,10 @@ Goal: about 56-60 slides for a 60-minute talk. Nothing below has been done.
 - Slide 60 (FAIR data) could be folded into slide 61 (data assimilation) if time is short. Saves 1.
 - Section 1: when integrated, keep about 12 slides instead of the 24 old pages (3 pillars, one M1+M2 comparison, M3 in 3 slides, nutshell).
 Total saving about 13 slides: 68 - 13 = 55 plus section 1 growth, so about 58-60.
+
+## Change log: Sections 1 and 2 filled (deck now 78 slides)
+- Section 1 (slides 4-23): three pillars with old-deck figures; P1 traditional vs emergent view; P2 plants; P3 deep carbon; M1/M2/M3 overview; new M1 and M2 slides (LUCAS map, pool models); geophysics timeline with figures; new M3 overview; M3.1 observations/model space and structural model (2 new slides); M3.2 equations and J = σ*E (Eq. 3); M3.3 complex conductivity; new M3.3 slides (self-potential, bacterial double layer, σ'' vs TOC, kaolin-biochar); new "in a nutshell" native diagram.
+- Section 2 (slides 27-38): R1 and R2 filled (with logos), two pillars, rise of Agrogeophysics (seminar, divulgation, catalogue photos), A1-A3.3, D1, D2 as question / method / result + old-deck figures.
+- Quotes on these slides replaced by plain citations: no verbatim quote was invented. Add exact quotes if wanted.
+- To check by Ben: wording of method lines for A1-A3.3, D2 (written from old slide titles and captions only), figure sizes (some tall figures are small), the arrow origin on the M3 overview oval (slide 12).
+- Still open: quote sentences (slides 41, 51, 59, 67), collaborator affiliations, speech update to the new numbering, critical scientific review, pastel restyle, cuts decision.
