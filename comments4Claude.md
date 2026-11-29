@@ -109,3 +109,14 @@ Status: current deck = 46 slides; many are still template skeletons (generic tit
 
 ## To do: readability of figures (added by Ben, 29 Nov)
 - [ ] Give pictures and figures more space on the slides (larger, fewer elements around them) so they are readable from the back of the room. Candidates: slides 36, 43, 44, 52, 53, 60, 65-67. Combine with the cuts decided for the time limit.
+
+## Suggested cuts / merges (NOT APPLIED: Ben decides). Slide numbers as of the 68-slide deck
+Goal: about 56-60 slides for a 60-minute talk. Nothing below has been done.
+- Slides 31, 41, 49, 57 ("my" problem/methods/quote slide of each line): duplicate the objectives and method slides. Cut or keep only the quote. Saves 4.
+- Slides 17-18 (R1 Before CSIC, R2 At CSIC): repeat the roadmaps of slides 15-16. Cut or merge. Saves 2.
+- Slides 36-37 (root and subsoil carbon): merge into one slide. Saves 1.
+- Slides 44-45 (microbial activity: problem and two pathways): merge into one. Saves 1.
+- Network + funding of each line (38+39, 46+47, 54+55, 62+63): one combined "partners and funding" slide per line. Saves 4.
+- Slide 60 (FAIR data) could be folded into slide 61 (data assimilation) if time is short. Saves 1.
+- Section 1: when integrated, keep about 12 slides instead of the 24 old pages (3 pillars, one M1+M2 comparison, M3 in 3 slides, nutshell).
+Total saving about 13 slides: 68 - 13 = 55 plus section 1 growth, so about 58-60.
