@@ -29,4 +29,5 @@ Commit as me as author. You can push.
 - Palette: CSIC blue (#1F5FA8, light #DBE8F7, text #174A85) + CSIC red (#AF071F, light tint #F9E1E5) + neutral greys (#EEF2F7, #52627A, #1B2A41). Used uniformly (blue = projects/grants, solid blue = milestones, red tint = transfer/impact, grey = withdrawn/not funded).
 - No shadows on shapes. Image placeholders: dashed grey box with "Add image here".
 - Shapes must stay editable (native boxes/arrows, no flattened pictures for diagrams).
+- Callouts of the same nature always have the same format: Problem / Issue / Fact / Current state = light box (#F3F7FC, blue label); Methods / Method = solid CSIC blue with white text; Outcome / Result / Aim = green (#E6F2EE); Resources = green card; Bottlenecks = red card; Policy framework / Policy support = the callouts of the Line intro slides.
 - Language: all slide text in English (translate Spanish text from the old deck, e.g. "Red de colaboradores" -> "Collaboration network", "Financiación" -> "Funding").

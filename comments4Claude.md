@@ -183,3 +183,15 @@ Total saving about 13 slides: 68 - 13 = 55 plus section 1 growth, so about 58-60
 - [x] Speech renumbered to 81 slides: `speech/speech_81_slides.md`.
 - [ ] EJP SOIL logo still not placed; palette choice still open; Aberkani affiliation, Padua/Berkeley dates, "Supervision Pilar" still open.
 - [ ] Provide logos: EU Mission Soil (slide 58), FBBVA (66), EJP SOIL; figure for Fülöp et al. 2026 (55). Verify MSCA GROWING and PRIMA TWISTT amounts (not found online).
+
+## Change log 2026-11-30 (batch 8, deck = 83 slides)
+- [x] Slide 14 (M3.1 workflow) removed. Slide 18 (complex conductivity): smaller equation, labelled Eq. 2 like slide 17/18. Slide 35: LAI defined (leaf area index, from satellite remote sensing).
+- [x] Novelty slide moved to the end as a simplified recap (slide 81, "In summary: two routes to SOM evidence"), nav pill of section 4.
+- [x] Slide 41 (Line 1): Policy framework / Policy support callouts, same layout as the Line 2-4 intro slides.
+- [x] Callout rule added to README ("same nature = same format"); Problem/Methods callouts of Line 2 and Line 3 intro slides restyled to match slide 43/45.
+- [x] Slide 46 (L1.2 root and subsoil) rewritten with Balesdent 2018, Rao 2020, Flores Orozco 2026. Slide 47 rebuilt: conceptual figure of the depth of investigation (soil profile, sensitivity footprints, complex conductivity layer), instead of the bar chart.
+- [x] Slides 54 and 63: narrower text, larger figures. Slide 59: Peruzzo quote below the figure placeholder.
+- [x] New slide 68: conceptual figure SPAC + SOM (pyTSEB, pyCATHY, SOM pools, coupling variables). New slide 73: SOM model equations (Eq. 4 pool balance, Eq. 5 environmental modifier, Eq. 6 ensemble update) with where each data type enters. Generic forms; cited Abramoff 2018, Davidson 2012, Evensen 2003: CHECK that these equations match the model you intend to couple.
+- [x] Speech: `speech/speech_83_slides.md` (replaces the 81-slide version).
+- [ ] Tribunal members: names not found online (BOE lists only exclusions and member changes, e.g. tribunal 24 "Sistemas de Producción, Agronomía y Agua": A. Merino García replaced by X. L. Otero Pérez). Send me the names and I will add their relevant papers where the science supports it.
+- [ ] Weak-evidence slides still to review for references (Line 2 and Line 3 problem statements, observatories, AI strategies).
