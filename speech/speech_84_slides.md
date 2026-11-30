@@ -35,10 +35,10 @@ The estimate is about 35 minutes of speech. The 60-minute slot leaves 15 to 20 m
 | Opening | 1-2 | 1 min 03 s |
 | 1. State of the art | 3-23 | 9 min 52 s |
 | 2. Contribution | 24-38 | 6 min 52 s |
-| 3. Future directions | 39-75 | 17 min 05 s |
-| 4. CSIC integration | 76-82 | 3 min 47 s |
-| Conclusion | 83-83 | 0 min 29 s |
-| **Total** | 83 | **39 min 08 s** (limit 60 min) |
+| 3. Future directions | 39-76 | 18 min 05 s |
+| 4. CSIC integration | 77-83 | 3 min 47 s |
+| Conclusion | 84-84 | 0 min 29 s |
+| **Total** | 84 | **40 min 08 s** (limit 60 min) |
 
 ## Opening
 
@@ -484,9 +484,15 @@ The estimate is about 35 minutes of speech. The 60-minute slot leaves 15 to 20 m
 
 **Say:** Now the equations of the SOM model, in a general form. Equation four: each pool changes with its inputs, plus the transfers from the other pools, minus its own decay. Equation five: all the decay rates are scaled by a modifier, which depends on water content and temperature. This is where geophysics enters: the water content comes from resistivity, through a petrophysical relationship. Equation six: the ensemble update. We correct the model state with the observations, weighted by their uncertainties. H is the observation operator that links the model to the geophysical data. So the structure of the model stays standard. Geophysics provides the water content for the modifier, and the data for the update.
 
+**Bridge:** *Now, how current data assimilation compares with my proposal.*
+
+### Slide 74. L4.2 Data assimilation for SOM: today and with geophysics  · ~60 s
+
+**Say:** Let me compare the current practice with my proposal. At the top, what constrains models today, in the studies I read. Cores: stocks, particulate and mineral fractions, and radiocarbon. Fluxes and biomass: net ecosystem exchange, latent heat, soil CO2. And point sensors of water content and temperature. These data update the parameters and the respiration. They rarely update the carbon pools. Below, the geophysics route. First, water: resistivity gives water content maps, in time-lapse. This is established. Second, retention curves, from time-lapse data, in a hydrological model. This is emerging. Third, microbes: the imaginary conductivity responds to bacterial and organic surfaces. In soils, this is still a hypothesis. Fourth, respiration: conductivity is linked to CO2 diffusion and oxygen-limited decomposition. This is emerging. The model is the same. The new constraints first update the water content and the decay modifier. Updating the carbon pools is my hypothesis.
+
 **Bridge:** *Partners for Line four.*
 
-### Slide 74. L4.3 Network (FAST)  · ~7 s
+### Slide 75. L4.3 Network (FAST)  · ~7 s
 
 **Say:** Partners at UCLouvain and Utah State University.
 
@@ -494,49 +500,49 @@ The estimate is about 35 minutes of speech. The 60-minute slot leaves 15 to 20 m
 
 ## 4. CSIC integration
 
-### Slide 75. L4.4 Funding (FAST)  · ~12 s
+### Slide 76. L4.4 Funding (FAST)  · ~12 s
 
 **Say:** SPAC-CRADLE is funded. Other calls are targeted.
 
 **Bridge:** *That closes the four lines. Now, how does this fit CSIC?*
 
-### Slide 76. Divider 4  · ~9 s
+### Slide 77. Divider 4  · ~9 s
 
 **Say:** Part four: the integration within CSIC.
 
 **Bridge:** *First, the places where I work.*
 
-### Slide 77. Long-term observatories  · ~41 s
+### Slide 78. Long-term observatories  · ~41 s
 
 **Say:** I work at three levels. La Poveda, the experimental farm, with more than ten years of SOM studies. The Fuenlabrada Living Lab, which is the approach recommended by European programmes. And Majadas de Tiétar, an ICOS site, where I am a contributor. They connect to the European critical zone observatories, ECZ and eLTER. My project iLink is a first step to bring Spain into this network.
 
 **Bridge:** *Now the link with the CSIC strategy on artificial intelligence.*
 
-### Slide 78. AI strategies  · ~32 s
+### Slide 79. AI strategies  · ~32 s
 
 **Say:** The CSIC strategy for artificial intelligence has two aims for me. One: learn the geophysical signature of SOM. For this I train petrophysical relationships. Two: make SOM predictions physically consistent. For this I use data assimilation and physics-informed machine learning, inside SOM models. It is not generic AI. The physics stays in the model.
 
 **Bridge:** *And the other CSIC programmes.*
 
-### Slide 79. Integration within CSIC  · ~18 s
+### Slide 80. Integration within CSIC  · ~18 s
 
 **Say:** I will identify and boost emerging monitoring technologies, with CSIC programmes such as Activa-T and ICEX. And I will contribute to the CSIC Scientific Challenges 2030.
 
 **Bridge:** *Now, the concrete plan.*
 
-### Slide 80. 5-year plan: timeline  · ~29 s
+### Slide 81. 5-year plan: timeline  · ~29 s
 
 **Say:** The plan has five years. Each line goes from set-up, to core monitoring, to transfer. The set-up is in the first years: trials, calibrations, protocols. Then the core monitoring. Then transfer: guidelines, indicators, open protocols. Open sensors, PhD training and the observatories work across all lines.
 
 **Bridge:** *Let me recap what is new.*
 
-### Slide 81. In summary: two routes to SOM evidence  · ~45 s
+### Slide 82. In summary: two routes to SOM evidence  · ~45 s
 
 **Say:** Before the conclusion, one slide to recap what is new. There are two routes to evidence about soil organic matter. In grey, the conventional route: sampling, laboratory analysis, point data, models. It is accurate, but there are few points, mostly in the topsoil. In blue, the geophysics route, my contribution: a survey without digging, inversion and petrophysics, a few well-placed cores, maps and time-lapse, and then model and assimilation. Three things change: points become maps, snapshots become time-lapse, and the topsoil becomes the subsoil. Geophysics does not replace sampling. It shows where to sample, and it fills the space between the samples.
 
 **Bridge:** *So, in five years.*
 
-### Slide 82. In five years: the deliverables  · ~40 s
+### Slide 83. In five years: the deliverables  · ~40 s
 
 **Say:** To summarise the five years, three deliverables. First, evidence: maps of the drivers of SOM and of soil carbon, with uncertainty, validated by sampling. Second, tools: open codes, FAIR data and low-cost hardware that others can reuse. Third, community: a Spanish agrogeophysics node, linked to the European observatories. And the idea that connects everything: sampling tells us what, sensing tells us where and when, models tell us what comes next.
 
@@ -544,6 +550,6 @@ The estimate is about 35 minutes of speech. The 60-minute slot leaves 15 to 20 m
 
 ## Conclusion
 
-### Slide 83. Thank you  · ~29 s
+### Slide 84. Thank you  · ~29 s
 
 **Say:** To conclude, one idea. Sampling tells us what. Sensing tells us where and when. Models tell us what comes next. I propose to make this chain work for SOM conservation, with open tools and at the scale of a farm. Thank you for your attention. I am happy to answer your questions.

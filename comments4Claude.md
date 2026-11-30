@@ -195,3 +195,8 @@ Total saving about 13 slides: 68 - 13 = 55 plus section 1 growth, so about 58-60
 - [x] Speech: `speech/speech_83_slides.md` (replaces the 81-slide version).
 - [ ] Tribunal members: names not found online (BOE lists only exclusions and member changes, e.g. tribunal 24 "Sistemas de Producción, Agronomía y Agua": A. Merino García replaced by X. L. Otero Pérez). Send me the names and I will add their relevant papers where the science supports it.
 - [ ] Weak-evidence slides still to review for references (Line 2 and Line 3 problem statements, observatories, AI strategies).
+
+## Change log 2026-11-30 (batch 9, deck = 84 slides)
+- [x] New slide 74: data assimilation for SOM, current practice (cores, fluxes and biomass, point sensors; Brunmayr 2024, Delhez 2026, Thaysen 2014, Yan 2019) versus the geophysics route (water, retention curves, sigma'' microbial effect, respiration), each tagged Established / Emerging / Hypothesis. CHECK the status tags against your own results.
+- [x] Speech renamed `speech/speech_84_slides.md`.
+- Gap statement to keep honest: in the papers read, none constrains SOC pools nor uses spatial subsurface data; the wider literature was not surveyed.
