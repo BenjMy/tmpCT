@@ -153,7 +153,7 @@ Total saving about 13 slides: 68 - 13 = 55 plus section 1 growth, so about 58-60
 ## Change log 2026-11-29 (batch 4)
 - [x] SPAC-CRADLE confirmed FUNDED by Ben: caption on slide 49 corrected; the other slides already said Funded. Old "submitted" mention is obsolete.
 - [x] Palette proposals (A CSIC neutral, B soft blue + red tint, C warm rose + grey) with 4 sample slides each in `template/` (pptx + `palette_proposals_preview.png` + `README_palettes.md`). CSIC corporate colours: red #AF071F (Pantone 1807 C), grey #BCBDBE (Pantone 429 C), black; the CSIC manual defines no blue. Ben to choose, then I apply it deck-wide and update the README rule.
-- [x] Speech: `speech/speech_84_slides.md` (84 slides, oral rewrite with bridge sentences and a pronunciation list; replaces the 82-slide draft)
+- [x] Speech: `speech/speech_81_slides.md` (81 slides, oral rewrite with bridge sentences and a pronunciation list; replaces the 82-slide draft)
 - [x] The 8 remaining "Add image here" placeholders (Line intro/problem slides 43, 53, 61, 69) replaced by one larger figure each (reused from the line's own slides; they repeat figures already shown: candidates for cutting).
 - [x] L*.1 Objectives: boxes widened.
 - Figures not yet used from the old deck: logos MAX, EJP SOIL, PREPSOIL, eLTER (slides 77-79), book images of p.3, a few secondary figures of old p.14-16 and p.34. Tell me which to add.
@@ -166,3 +166,19 @@ Total saving about 13 slides: 68 - 13 = 55 plus section 1 growth, so about 58-60
 - [x] PDF refreshed from the pptx (`CT2026 – Slides BM.pdf`); regenerate after every change.
 - [ ] Ben to check: GRWATER and Olalla et al. status (A3.2, A3.3); Ben's role in OhmPi (D2); whether to cite Hararuk 2014 for parameter estimation on slide 74.
 - [ ] EJP SOIL logo still not placed; palette choice (A, B or C) still open.
+
+## Change log 2026-11-30 (batch 7, from Ben's slide notes; deck = 81 slides)
+- [x] Novelty slide 42 (conventional route grey vs geophysics route blue, with coverage/time/depth); same grey/blue frames reused in L1.2 (46, 47) and L2.2 (56).
+- [x] 40: divider lists the four lines with short titles. 41: Line 4 no longer highlighted.
+- [x] 42+43 merged into slide 43 (policy need, problem, approach; aerial photo captioned "Aerial view of La Poveda CSIC experimental farm"). Picca quote dropped; text follows the VISIÓN document.
+- [x] 48+49 merged into slide 48 (issue / method / outcome). States honestly that SOC cannot be seen at depth; maps root-activity depth and subsoil retention instead. Typical depth of investigation added (ERT about one fifth of array length; multi-coil EMI about 0.5-2 m): approximate values, CHECK for your instruments.
+- [x] 51: Atekwana reference under the figure. 52: retention-curve figure removed (it stays in L2.2 slide 54); placeholder added.
+- [x] 55: TDR and EC figures split with legends; placeholder for the reviewed paper. I could not find "Ursul and Jougnot"; the matching paper is Fülöp, Nunan, Gueye & Jougnot 2026, SOIL 12, 703-714 (used in the reference). CHECK.
+- [x] 58 Mission Soil logo and 66 FBBVA logo: placeholders only (the sandbox cannot download from the web). Please provide the files.
+- [x] 60 (L3 problem): wrong image replaced by placeholder.
+- [x] 63, 64: less text, larger figures. 65: photos of Dionisos Andujar and Giorgio Cassiani swapped.
+- [x] 68: L4 problem merged into the objectives slide. 69: SPAC explained (pyTSEB = plant + atmosphere, pyCATHY = surface + subsurface water). 70: FAIR slide simplified, larger figure.
+- [x] 71, 72: geophysics-in-SOM-model and data assimilation slides rewritten in simple three- and four-card flows (old 73-75 removed).
+- [x] Risks/fallback slide removed; replaced by "In five years" deliverables punchline (80). Content kept in `speech/backup_risks_and_fallbacks.md`.
+- [x] Speech renumbered to 81 slides: `speech/speech_81_slides.md`.
+- [ ] EJP SOIL logo still not placed; palette choice still open; Aberkani affiliation, Padua/Berkeley dates, "Supervision Pilar" still open.

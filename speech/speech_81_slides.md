@@ -1,4 +1,4 @@
-# Speech, slide by slide (84-slide deck)
+# Speech, slide by slide (81-slide deck)
 
 Oral version, written for a non-native English speaker. Rules used: one idea per sentence, short sentences, the same word for the same idea, no idioms, numbers in words, and a **bridge** (transition) sentence at the end of each slide so the next slide never starts cold.
 The estimate is about 35 minutes of speech. The 60-minute slot leaves 15 to 20 minutes for pointing at the figures, mostly on slides 14, 19, 24 and 32-39. Estimated time = 2 words per second (120 words per minute) plus 3 seconds per slide for pauses and pointing. Rehearse out loud and adjust.
@@ -27,6 +27,7 @@ The estimate is about 35 minutes of speech. The 60-minute slot leaves 15 to 20 m
 | Kalman | KAL-man |
 | Cole-Cole | COAL COAL |
 
+
 ## Time budget (estimate)
 
 | Part | Slides | Estimated |
@@ -34,10 +35,10 @@ The estimate is about 35 minutes of speech. The 60-minute slot leaves 15 to 20 m
 | Opening | 1-2 | 1 min 03 s |
 | 1. State of the art | 3-24 | 10 min 28 s |
 | 2. Contribution | 25-39 | 6 min 52 s |
-| 3. Future directions | 40-77 | 13 min 04 s |
-| 4. CSIC integration | 78-83 | 2 min 48 s |
-| Conclusion | 84-84 | 0 min 29 s |
-| **Total** | 84 | **34 min 46 s** (limit 60 min) |
+| 3. Future directions | 40-73 | 15 min 16 s |
+| 4. CSIC integration | 74-80 | 3 min 02 s |
+| Conclusion | 81-81 | 0 min 29 s |
+| **Total** | 81 | **37 min 12 s** (limit 60 min) |
 
 ## Opening
 
@@ -293,17 +294,17 @@ The estimate is about 35 minutes of speech. The 60-minute slot leaves 15 to 20 m
 
 **Bridge:** *Line one.*
 
-### Slide 42. Line 1 intro  · ~24 s
+### Slide 42. The novelty: two routes  · ~71 s
 
-**Say:** Line one is anchored in European policy: the Soil Monitoring Law, the carbon farming framework, the CAP and the Soil Mission. These policies need independent evidence on soil carbon, and also subsoil data where sampling is costly.
+**Say:** Before the four lines, one slide on what is new. There are two routes to evidence about soil organic matter. The conventional route, in grey: we sample the soil, we analyse it in the laboratory, and we get point data. These data calibrate the models. This route is accurate, but it has few points, mostly in the topsoil. The geophysics route, in blue, is my contribution. We survey without digging. We invert the data and apply a petrophysical relationship. We take a few well-placed cores to calibrate. And we get maps and time-lapse, with uncertainty. Three things change: coverage, time and depth. Important: geophysics does not replace sampling. It shows where to sample, and it fills the space between the samples. You will see the same grey and blue colours in each line.
 
-**Bridge:** *What is the problem exactly?*
+**Bridge:** *Now, Line one.*
 
-### Slide 43. Line 1 problem  · ~20 s
+### Slide 43. Line 1: conserve and enhance SOM  · ~64 s
 
-**Say:** Quantifying biochar and deep carbon with sampling alone is slow and sparse. Biochar-rich materials are used more and more in soils and substrates, so we need a way to monitor them.
+**Say:** Line one is about conservation and enhancement of soil organic matter. First, the policy need. The Soil Monitoring Law, the carbon farming framework, the CAP and the Soil Mission all need independent evidence on soil carbon, also in the subsoil, where sampling is costly. Second, the problem. Biochar and deep carbon are hard to quantify: sampling is slow, sparse and mostly in the topsoil. And where carbon is placed matters, not only how much, because each soil has a finite capacity to stabilise carbon. Third, my approach: non-invasive, time-lapse geophysics to guide the sampling. I follow two avenues: biochar, and root and subsoil carbon, deeper than thirty centimetres. The photo shows La Poveda, our experimental farm.
 
-**Bridge:** *How do I respond?*
+**Bridge:** *Let me state the two avenues clearly.*
 
 ### Slide 44. L1.1 Objectives  · ~20 s
 
@@ -329,226 +330,208 @@ The estimate is about 35 minutes of speech. The 60-minute slot leaves 15 to 20 m
 
 **Bridge:** *Now the second avenue: roots and the subsoil.*
 
-### Slide 48. L1.2 Pore domains  · ~18 s
+### Slide 48. L1.2 Root and subsoil carbon targeting  · ~94 s
 
-**Say:** In each soil texture, pore domains decide how carbon acts. We want to identify the depth of root activity and the hydraulic properties of the subsoil.
+**Say:** Now the second avenue. The issue: the subsoil, below thirty centimetres, holds much of the carbon, but we rarely sample it. And each soil has a limited capacity to stabilise carbon. I must be precise about the method. Geophysics cannot see soil organic carbon at depth directly. But it can map what controls its turnover. First, the depth of root activity, with time-lapse resistivity and electromagnetic induction. Second, the water retention of the subsoil, by assimilating the data in a hydrological model. Then geophysics guides where we take a few deep cores for calibration. About depth: resistivity tomography reaches about one fifth of the array length, so three to five metres with forty-eight electrodes at half a metre. Multi-coil electromagnetic induction reaches about half a metre to two metres. These are typical values and they depend on the site and the instrument. The figure, from Wu and colleagues, shows that organic carbon changes the pore domains in a way that depends on texture. The field sites are deep-rooted crops, perennials and agroforestry, in the SPAC-CRADLE project.
 
-**Bridge:** *And the deep carbon.*
+**Bridge:** *Who are my partners for Line one?*
 
-### Slide 49. L1.2 Deep carbon  · ~13 s
-
-**Say:** Each soil has a limited capacity to store stable carbon. Geophysics reaches more depth than traditional sensors.
-
-**Bridge:** *Who works with me?*
-
-### Slide 50. L1.3 Network (FAST)  · ~9 s
+### Slide 49. L1.3 Network (FAST)  · ~9 s
 
 **Say:** My collaborators are in Belgium, Morocco and Spain, as shown.
 
 **Bridge:** *And the funding.*
 
-### Slide 51. L1.4 Funding (FAST)  · ~12 s
+### Slide 50. L1.4 Funding (FAST)  · ~12 s
 
 **Say:** SPAC-CRADLE is funded. EUROSPONGE was not funded. I target Biodiversa plus and Marie Curie training networks.
 
 **Bridge:** *Line two.*
 
-### Slide 52. Line 2 intro  · ~16 s
+### Slide 51. Line 2 intro  · ~16 s
 
 **Say:** Line two is about soil health. In Europe, soils suffer from compaction and loss of carbon. But there is no routine screening.
 
 **Bridge:** *What is the scientific basis?*
 
-### Slide 53. Line 2 problem  · ~18 s
+### Slide 52. Line 2 problem  · ~18 s
 
 **Say:** Microbes change the surface chemistry of minerals and the chemistry of the pore water. These changes can be measured, as Atekwana and colleagues reviewed in 2006.
 
 **Bridge:** *What are the objectives?*
 
-### Slide 54. L2.1 Objectives  · ~18 s
+### Slide 53. L2.1 Objectives  · ~18 s
 
 **Say:** Two avenues. One: soil health monitoring, with methods sensitive to porosity, compaction and water retention. Two: quantifying microbial activity, with a new inversion and a new petrophysical model.
 
 **Bridge:** *First, soil health.*
 
-### Slide 55. L2.2 Soil health  · ~17 s
+### Slide 54. L2.2 Soil health  · ~17 s
 
 **Say:** We target indicators of compaction and water retention in the field. The question is: is there evidence linking the inverted water retention curve to organic matter?
 
 **Bridge:** *Now, microbial activity.*
 
-### Slide 56. L2.2 Microbial activity  · ~27 s
+### Slide 55. L2.2 Microbial activity  · ~36 s
 
-**Say:** Conventional moisture sensors use the dielectric permittivity. They say nothing about pore connectivity. Microbial processes change the geophysical properties of the soil. So I use electrical methods to estimate respiration and gas diffusion. This is a hypothesis, and I plan a validation.
+**Say:** Conventional moisture sensors use the dielectric permittivity. They say nothing about pore connectivity. Microbial processes change the geophysical properties of the soil. So I use electrical methods to estimate respiration and gas diffusion. This is a hypothesis. A recent laboratory study by Fülöp, Nunan, Gueye and Jougnot tests electrical conductivity as a proxy of diffusion-limited respiration. I plan a field validation.
 
 **Bridge:** *Let me compare the two pathways.*
 
-### Slide 57. L2.2 Two pathways  · ~21 s
+### Slide 56. L2.2 Two pathways  · ~21 s
 
 **Say:** On the left, the classical pathway: destructive sampling, incubation, point data. On the right, the new pathway: non-invasive surveys, time-lapse complex conductivity, and maps of activity. A petrophysical model links the two.
 
 **Bridge:** *Who are the partners?*
 
-### Slide 58. L2.3 Network (FAST)  · ~8 s
+### Slide 57. L2.3 Network (FAST)  · ~8 s
 
 **Say:** Partners at the Sorbonne, Berkeley and ILVO.
 
 **Bridge:** *And the funding.*
 
-### Slide 59. L2.4 Funding (FAST)  · ~12 s
+### Slide 58. L2.4 Funding (FAST)  · ~12 s
 
 **Say:** SPAC-CRADLE is funded. RESPIRE is submitted. I target the ERC Consolidator grant and the EU Soil Mission.
 
 **Bridge:** *Line three.*
 
-### Slide 60. Line 3 intro  · ~13 s
+### Slide 59. Line 3 intro  · ~13 s
 
 **Say:** Line three: spatialising SOM stabilisation. With fewer, better placed samples, we can build carbon maps with uncertainty.
 
 **Bridge:** *Why is this difficult?*
 
-### Slide 61. Line 3 problem  · ~17 s
+### Slide 60. Line 3 problem  · ~17 s
 
 **Say:** Field studies have too many confounding factors. Laboratory studies are too simple. Fabricated ecosystems, at the mesoscale, are the missing link, as Peruzzo and colleagues wrote in 2024.
 
 **Bridge:** *Objectives.*
 
-### Slide 62. L3.1 Objectives  · ~19 s
+### Slide 61. L3.1 Objectives  · ~19 s
 
 **Say:** Two avenues. One: from the pore scale to the landscape, with low-cost instruments and upscaling methods tested in fabricated ecosystems. Two: fast and extensive data, with UAV and tractor-mounted geophysics.
 
 **Bridge:** *First, the uncertainties.*
 
-### Slide 63. L3.2 Uncertainties (FAST)  · ~12 s
+### Slide 62. L3.2 Uncertainties (FAST)  · ~12 s
 
 **Say:** The point is to carry the uncertainty from one scale to the next.
 
 **Bridge:** *How do we do it?*
 
-### Slide 64. L3.2 Pore to ecosystem  · ~15 s
+### Slide 63. L3.2 Pore to ecosystem  · ~15 s
 
 **Say:** Fabricated ecosystems let us control the variables and follow the full carbon budget. So we can isolate the mechanisms of SOM conservation.
 
 **Bridge:** *Next, speed.*
 
-### Slide 65. L3.2 Fast data  · ~20 s
+### Slide 64. L3.2 Fast data  · ~20 s
 
 **Say:** Conventional sampling is too slow and too sparse. UAV and tractor-mounted geophysics give faster and wider data. For transfer, I rely on Tech4Agro. The bottlenecks are real: the signal-to-noise ratio on UAV is low.
 
 **Bridge:** *Partners.*
 
-### Slide 66. L3.3 Network (FAST)  · ~8 s
+### Slide 65. L3.3 Network (FAST)  · ~8 s
 
 **Say:** Partners in Spain, Belgium, Germany, Italy and the United States.
 
 **Bridge:** *Funding.*
 
-### Slide 67. L3.4 Funding (FAST)  · ~10 s
+### Slide 66. L3.4 Funding (FAST)  · ~10 s
 
 **Say:** SPAC-CRADLE and GRWATER are funded. One European partnership call was not funded.
 
 **Bridge:** *Line four.*
 
-### Slide 68. Line 4 intro  · ~13 s
+### Slide 67. Line 4 intro  · ~13 s
 
 **Say:** Line four: better models of plant water and nutrient needs, and of the soil water distribution.
 
 **Bridge:** *What is missing today?*
 
-### Slide 69. Line 4 problem  · ~16 s
+### Slide 68. L4.1 Objectives  · ~31 s
 
-**Say:** Models are weakly coupled with soil, plant and atmosphere processes. As we saw, tomography shows the patterns of irrigation and roots.
-
-**Bridge:** *So what do I do?*
-
-### Slide 70. L4.1 Objectives  · ~18 s
-
-**Say:** Two avenues. One: improve the coupling of the soil, plant and atmosphere components, with the SOM part. Two: use these inputs in SOM models, with data assimilation.
+**Say:** Line four starts from a problem: soil organic matter models are weakly coupled with soil, plant and atmosphere processes. So we lack carbon estimates where nobody samples. Two avenues. One: improve the coupling of the soil, plant and atmosphere components, including the SOM part. Two: use these inputs in SOM models, with data assimilation.
 
 **Bridge:** *First, the coupling.*
 
-### Slide 71. L4.2 Connecting the pieces  · ~60 s
+### Slide 69. L4.2 Connecting the pieces  · ~70 s
 
-**Say:** The idea is a chain of three open tools. First, pyTSEB: it takes land-surface temperature, leaf area and weather, and gives evaporation and transpiration. Second, pyCATHY: it takes rain and the evaporation and transpiration from pyTSEB, and computes the water content in the soil, and the root uptake. Third, a SOM model: it takes the water content, the temperature and the carbon input, and gives the carbon pools and the CO2 flux. Geophysics adds water content from resistivity, to calibrate and update pyCATHY. Earth observation gives temperature, leaf area and productivity. The first two tools exist. The coupling with SOM is my future work.
+**Say:** The idea is a chain of three open tools. First, the SPAC: the soil, plant, atmosphere continuum. pyTSEB covers the plant and the atmosphere. It takes land-surface temperature, leaf area and weather, and gives evaporation and transpiration. Second, pyCATHY covers the water in the soil, at the surface and below. It takes rain and the evaporation and transpiration from pyTSEB, and computes the water content and the root uptake. Third, a SOM model takes the water content, the temperature and the carbon input, and gives the carbon pools and the CO2 flux. Geophysics adds water content from resistivity, to calibrate and update pyCATHY. Earth observation gives temperature, leaf area and productivity. The first two tools exist. The coupling with SOM is my future work.
 
 **Bridge:** *This chain needs open data. That is the next slide.*
 
-### Slide 72. L4.2 FAIR data (FAST)  · ~17 s
+### Slide 70. L4.2 FAIR data (FAST)  · ~37 s
 
-**Say:** I use programming interfaces and harmonised STAC datasets, with a performance analysis to follow the errors. Open and FAIR by design.
+**Say:** I use programming interfaces and harmonised STAC datasets. The aim: one open system that links SOM, geophysical and satellite data. Three words: connect, share, check. Connect the data with interfaces. Share them, open and FAIR. Check the quality with a performance analysis. The picture is the AgSee concept, a project that was not funded; the ideas remain.
 
-**Bridge:** *Now, the central question for this line.*
+**Bridge:** *Now, the central question: how does geophysics enter a SOM model?*
 
-### Slide 73. L4.2 Geophysics and a SOM model  · ~64 s
+### Slide 71. How geophysics enters a SOM model  · ~85 s
 
-**Say:** How can geophysical data enter a SOM model? Let me compare the two sides. On the left, the SOM model. Its inputs are carbon input, water content and temperature. Its states are the pools: particulate and mineral-associated carbon. Its parameters are the decay rates. Its outputs are carbon stocks and CO2 flux. On the right, geophysics. Its inputs are the current and the frequency. Its data are resistance and phase. After inversion, its outputs are the real and imaginary conductivity. In the middle, the variables that both sides share: water content, temperature, clay, and possibly organic carbon. So geophysics does not measure SOM directly. It measures these variables, and a model can use them.
+**Say:** Look at three boxes. On the left, the SOM model. It needs water, temperature and carbon input. It gives the carbon pools and the CO2 flux. On the right, the geophysical data. We inject current. We obtain maps of real and imaginary conductivity in time. In the middle, the key element: the observation operator, H. It is a translator. It converts the soil state into conductivity, with a petrophysical law. It puts the model grid on the survey mesh. And it computes the data that the instrument would measure. Then we compare expected and measured data, and we correct the model. There are two paths. The indirect path is established: conductivity gives water and temperature, and they drive decomposition. Camporese and colleagues did this for flow models in 2015. The direct path is a hypothesis: the imaginary conductivity increases with organic carbon and clay in the laboratory. I need to test it in the field.
 
-**Bridge:** *Now, how do we connect the two sides mathematically?*
+**Bridge:** *Now, how do we do the correction? With data assimilation.*
 
-### Slide 74. L4.2 Observation operator  · ~75 s
+### Slide 72. Data assimilation  · ~45 s
 
-**Say:** We need an observation operator, H. It is a chain of four steps. One: the model gives the states, such as water content and temperature. Two: a petrophysical law converts them into conductivity. Three: a mapping puts the model grid on the inversion mesh. Four: a geophysical forward model computes the data. Then we compare the prediction to the observation, and we update the model with a Kalman gain. There are two paths. The indirect path is established: conductivity gives water and temperature, and they drive decomposition. Camporese and colleagues assimilated resistivity in flow models in 2015. The direct path is a hypothesis: the imaginary conductivity increases with organic carbon and clay in the laboratory. I need a field calibration with soil samples. For bulk soil carbon, assimilation already exists, as Viskari and colleagues showed in 2020.
+**Say:** Data assimilation has four steps. One: the model forecasts the pools and fluxes. Two: we compare the expected data, through the operator H, with the real data from sampling, geophysics and satellites. Three: we update the pools and the parameters, and we weigh model and data by their uncertainty. One method is the ensemble Kalman filter. Four: the updated model predicts the stability of carbon, with uncertainty. And we repeat at each new survey. The model proposes, the data correct it.
 
-**Bridge:** *Now let me show the full loop.*
+**Bridge:** *Partners for Line four.*
 
-### Slide 75. L4.2 Data assimilation  · ~38 s
-
-**Say:** Here is the complete loop. Three sources: sampling and modelling, geophysical mapping, and remote sensing. They go into a data assimilation step, for example an ensemble Kalman filter. It weighs the model and the observations by their uncertainty, through the observation operator. It corrects the states and the parameters. The updated model gives a prediction: carbon stability and vulnerability maps, with uncertainty. And a performance analysis checks the errors.
-
-**Bridge:** *Partners.*
-
-### Slide 76. L4.3 Network (FAST)  · ~7 s
+### Slide 73. L4.3 Network (FAST)  · ~7 s
 
 **Say:** Partners at UCLouvain and Utah State University.
 
 **Bridge:** *And funding.*
 
-### Slide 77. L4.4 Funding (FAST)  · ~12 s
+## 4. CSIC integration
+
+### Slide 74. L4.4 Funding (FAST)  · ~12 s
 
 **Say:** SPAC-CRADLE is funded. Other calls are targeted.
 
 **Bridge:** *That closes the four lines. Now, how does this fit CSIC?*
 
-## 4. CSIC integration
-
-### Slide 78. Divider 4 (FAST)  · ~9 s
+### Slide 75. Divider 4  · ~9 s
 
 **Say:** Part four: the integration within CSIC.
 
 **Bridge:** *First, the places where I work.*
 
-### Slide 79. Long-term observatories  · ~41 s
+### Slide 76. Long-term observatories  · ~41 s
 
 **Say:** I work at three levels. La Poveda, the experimental farm, with more than ten years of SOM studies. The Fuenlabrada Living Lab, which is the approach recommended by European programmes. And Majadas de Tiétar, an ICOS site, where I am a contributor. They connect to the European critical zone observatories, ECZ and eLTER. My project iLink is a first step to bring Spain into this network.
 
 **Bridge:** *Now the link with the CSIC strategy on artificial intelligence.*
 
-### Slide 80. AI strategies  · ~32 s
+### Slide 77. AI strategies  · ~32 s
 
 **Say:** The CSIC strategy for artificial intelligence has two aims for me. One: learn the geophysical signature of SOM. For this I train petrophysical relationships. Two: make SOM predictions physically consistent. For this I use data assimilation and physics-informed machine learning, inside SOM models. It is not generic AI. The physics stays in the model.
 
 **Bridge:** *And the other CSIC programmes.*
 
-### Slide 81. Integration within CSIC  · ~18 s
+### Slide 78. Integration within CSIC  · ~18 s
 
 **Say:** I will identify and boost emerging monitoring technologies, with CSIC programmes such as Activa-T and ICEX. And I will contribute to the CSIC Scientific Challenges 2030.
 
 **Bridge:** *Now, the concrete plan.*
 
-### Slide 82. 5-year plan: timeline  · ~29 s
+### Slide 79. 5-year plan: timeline  · ~29 s
 
 **Say:** The plan has five years. Each line goes from set-up, to core monitoring, to transfer. The set-up is in the first years: trials, calibrations, protocols. Then the core monitoring. Then transfer: guidelines, indicators, open protocols. Open sensors, PhD training and the observatories work across all lines.
 
 **Bridge:** *Every plan has risks. Here are mine.*
 
-### Slide 83. 5-year plan: indicators and risks  · ~38 s
+### Slide 80. In five years: the deliverables  · ~40 s
 
-**Say:** For each line, I define indicators, the main risk, and a fallback. An example: in Line one, moisture and salinity can blur the link between conductivity and carbon. The fallback is to add complex conductivity and soil sensors, to calibrate at each site, and to use geophysics to guide the sampling. For funding, I stagger the calls: national, PRIMA and ERC, and I co-supervise PhD students.
+**Say:** To summarise the five years, three deliverables. First, evidence: maps of the drivers of SOM and of soil carbon, with uncertainty, validated by sampling. Second, tools: open codes, FAIR data and low-cost hardware that others can reuse. Third, community: a Spanish agrogeophysics node, linked to the European observatories. And the idea that connects everything: sampling tells us what, sensing tells us where and when, models tell us what comes next.
 
 **Bridge:** *I come to the conclusion.*
 
 ## Conclusion
 
-### Slide 84. Thank you  · ~29 s
+### Slide 81. Thank you  · ~29 s
 
 **Say:** To conclude, one idea. Sampling tells us what. Sensing tells us where and when. Models tell us what comes next. I propose to make this chain work for SOM conservation, with open tools and at the scale of a farm. Thank you for your attention. I am happy to answer your questions.
