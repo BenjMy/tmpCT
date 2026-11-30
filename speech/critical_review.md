@@ -100,3 +100,8 @@ Checked against the abstracts (Biogeosciences 20, 4625; GJI ggag038; VZJ vzj2.20
 - **A3.2, A3.3**: shown as ongoing work or aim, not as results. CHECK with Ben: what is already published for GRWATER and for Olalla et al.
 - **D1**: CAGS (Zenodo 2022) replaces "Mary et al. 2018"; pyCATHY is on PyPI (v0.1.3) so "not yet published" was removed. Still CHECK: Ben's role in OhmPi (D2).
 New slides 73-74 (inputs/outputs; observation operator) use: Camporese et al. 2015 WRR (EnKF with ERT; H = forward ERT model; Archie), Viskari et al. 2020 GMD (EAKF state assimilation in Yasso15), Strobel et al. 2023 GRL and Delarue et al. 2025 GJI (σ″ and organic carbon). Hararuk et al. 2014 (Bayesian parameter optimisation of a land-model soil carbon module) is a candidate for parameter estimation; not yet cited on a slide.
+
+## 6. Update 2026-11-30
+- Slide numbers in sections 1-4 above refer to the 82-slide version. Current deck: 81 slides (novelty slide added; Line 1 intro+problem, L1.2 root/subsoil, L4 problem+objectives merged; three data-assimilation slides reduced to two; risks slide replaced by the "In five years" punchline). See `comments4Claude.md` batch 7.
+- Funding amounts: MSCA GROWING and PRIMA TWISTT (both shown as 273,000 euro) could not be verified online (the Unipd and ERA-LEARN pages give no amounts). CHECK against the grant agreements before the talk.
+- Integrity check of the pptx (no duplicate parts, valid XML, no dangling relationships) passed. Not yet opened in real PowerPoint.

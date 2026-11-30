@@ -182,3 +182,4 @@ Total saving about 13 slides: 68 - 13 = 55 plus section 1 growth, so about 58-60
 - [x] Risks/fallback slide removed; replaced by "In five years" deliverables punchline (80). Content kept in `speech/backup_risks_and_fallbacks.md`.
 - [x] Speech renumbered to 81 slides: `speech/speech_81_slides.md`.
 - [ ] EJP SOIL logo still not placed; palette choice still open; Aberkani affiliation, Padua/Berkeley dates, "Supervision Pilar" still open.
+- [ ] Provide logos: EU Mission Soil (slide 58), FBBVA (66), EJP SOIL; figure for Fülöp et al. 2026 (55). Verify MSCA GROWING and PRIMA TWISTT amounts (not found online).
