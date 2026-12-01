@@ -21,3 +21,26 @@
 * [x] somehow merge slide 44 with slide 45
 
  
+
+## Round 3 (2026-12-01)
+* [x] slide 48: insert an equation (Cole–Cole, with parameters)
+* [x] objectives L4: FAIR data -> Objective 1 (moved first), Coupling SPAC -> Objective 2, Data assimilation (both slides) -> Objective 3
+* [x] slide 60: feedback loop for update (sampling + geophysics + satellites), geophysics highlighted as NEW
+* [x] slide 61: geophysics route as parallel routes a (water -> retention curves) and b (microbes -> respiration) -> SOM model -> shared Update
+* [x] slide 65: PrepSoil icon transparent background
+* [x] 5-year plan moved to end of section 3; outline (slide 2) updated
+* [x] slides 69/70 merged into one impactful summary slide (conceptual figure: sampling + geophysics = evidence)
+* [x] slide 20: Redox and Electrokinetic emphasised as SOM proxies
+* [x] annex: transition slide (already existing), J = σ*E slide (already existing), petrophysical/EDL equations, Cole–Cole, geophysics vs microbes (SP), EDL vs microbes (placeholder), methods glossary
+* [x] add Sinikka Jasmin Paulus (Max Planck Institute for Biogeochemistry) as international collaborator (L4.3; photo/logo placeholders)
+* [x] slide 42: Wu et al. figure larger, 3-word callout, conceptual figure reduced, legend text changed
+* [x] Kamal Aberkani affiliation: Multidisciplinary Faculty of Nador
+* [x] slide 46: less text space, larger figures; Line 2 problem statement moved there; removed from 47
+* [x] slide 47/53: removed added Line 2 / Line 3 sentences
+* [x] M3.2 Archie: petrophysics definition added
+* [x] slides 33/34: "In progress" badge
+* [x] slide 41 (and 61): method names replaced by "geophysical imaging"; methods glossary added in annex
+* [x] "Joint projects" -> "Related projects"
+* [x] slide 58 (now 59): SPAC coupling redrawn; pyTSEB and pyCATHY defined, open source, main contributor noted
+* [ ] to fill by user: photos/logos (Paulus, Utah State, ILVO, Sorbonne/CNRS, ULiège, Uni Bremen), annex figure placeholders, Kessouri et al. reference details, EDL-vs-microbes reference
+* [ ] method names still explicit in slides 29–32 (early-career results, left on purpose)
