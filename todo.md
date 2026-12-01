@@ -1,9 +1,9 @@
 * since I moved some slides the numbering refer to the nb in the right bottom footer
-* slide 23: improve the conceptual model (I want a 2d section of soil with a clay layer discontinuity, some trees and root systems). 
-* slide 23 (Conceptual models in geophysics ): I want a zoom in effect to show a unit of soil (add legend to both figures)
-* slide 23 (M3.3 Complex conductivity): same than slide 23 but with another zoom where the third fig seat.
-* slides 16/17/18 ; redo without equations or put the equations in small (very). Tribunal is not super maths.. Better conceptual images or flowchart. 
-* slide 16: define a, m, n: empirical parameters · ρ_fl: fluid resistivity · ϕ: porosity · S: saturation
+* [x] slide 23: improve the conceptual model (I want a 2d section of soil with a clay layer discontinuity, some trees and root systems). 
+* [x] slide 23 (Conceptual models in geophysics ): I want a zoom in effect to show a unit of soil (add legend to both figures)
+* [x] slide 23 (M3.3 Complex conductivity): same than slide 23 but with another zoom where the third fig seat.
+* [x] slides 16/17/18 ; redo without equations or put the equations in small (very). Tribunal is not super maths.. Better conceptual images or flowchart. 
+* [x] slide 16: define a, m, n: empirical parameters · ρ_fl: fluid resistivity · ϕ: porosity · S: saturation
 * [x] slide 7, P1 is higlighed but it should be P2 (foot), same for slide 8
 * [x] put logos of universities and funders in slide 25/26 , remove slide 27 amd 28
 * sldie 30: change image for community catalog, add a placeholder for image where I see nb of increasing publication in agrogeophy (see CAGS webpage) 
