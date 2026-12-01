@@ -6,16 +6,16 @@
 * [x] slide 16: define a, m, n: empirical parameters · ρ_fl: fluid resistivity · ϕ: porosity · S: saturation
 * [x] slide 7, P1 is higlighed but it should be P2 (foot), same for slide 8
 * [x] put logos of universities and funders in slide 25/26 , remove slide 27 amd 28
-* sldie 30: change image for community catalog, add a placeholder for image where I see nb of increasing publication in agrogeophy (see CAGS webpage) 
+* [x] sldie 30: change image for community catalog, add a placeholder for image where I see nb of increasing publication in agrogeophy (see CAGS webpage) 
 * [x] slide 38: add elctrical conductivty and between parentesis (sigma)
 * [x] slide 41: itemise, put emphsis on some words (bold)
-* [x] slide 42: promising avenue and how I will respond a bit larger font
+* [x] slide 42: promising avenue and how I will respond a bit larger font -- superseded: objectives slides removed, objectives are now in the slide titles
 * [x] For all callouts: the title font should be identical (bold + a bit larger font than the core text)
 * [x] Line 1 cover slide (41) --> use the Line 2 format (slide 50)
-* slide 57: use Calls and partnerships targeted panel for ERC and EU misison soil (just like in slide 49)
+* [x] slide 57: use Calls and partnerships targeted panel for ERC and EU misison soil (just like in slide 49)
 * [x] merge slides 68 and 69. 
 * [x] slide 61: rebuild each eleement (axes, callouts, lgend, labels) with the correct colormap. Keep each element individual as I want to add animations
-* for network slides. Add a logo of each instituation within the corresponding callout (tiny logo) that you can fetch from internet.
+* [x] for network slides. Add a logo of each instituation within the corresponding callout (tiny logo) that you can fetch from internet. -- NOTE: no internet in sandbox; used logos already in the deck (CSIC, Berkeley Lab, UNIPD, UCLouvain); dashed placeholders left for ILVO, Sorbonne/CNRS, ULiège, Uni Bremen, Utah State (Kamal Aberkani: affiliation unknown)
 * [x] for the slides: objectives of future lines of investigacion: remove the how I will respond. Try to merge with the next slides i.e put the objectives before the problem/method/question. Maybe as a header instead of L2.2 L*... 
 * [x] slide 29, 30, 31, 32 33,34,35: simplify shorten text!
 * [x] somehow merge slide 44 with slide 45
