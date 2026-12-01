@@ -4,20 +4,20 @@
 * slide 23 (M3.3 Complex conductivity): same than slide 23 but with another zoom where the third fig seat.
 * slides 16/17/18 ; redo without equations or put the equations in small (very). Tribunal is not super maths.. Better conceptual images or flowchart. 
 * slide 16: define a, m, n: empirical parameters · ρ_fl: fluid resistivity · ϕ: porosity · S: saturation
-* slide 7, P1 is higlighed but it should be P2 (foot), same for slide 8
-* put logos of universities and funders in slide 25/26 , remove slide 27 amd 28
+* [x] slide 7, P1 is higlighed but it should be P2 (foot), same for slide 8
+* [x] put logos of universities and funders in slide 25/26 , remove slide 27 amd 28
 * sldie 30: change image for community catalog, add a placeholder for image where I see nb of increasing publication in agrogeophy (see CAGS webpage) 
-* slide 38: add elctrical conductivty and between parentesis (sigma)
+* [x] slide 38: add elctrical conductivty and between parentesis (sigma)
 * slide 41: itemise, put emphsis on some words (bold)
 * slide 42: promising avenue and how I will respond a bit larger font
-* For all callouts: the title font should be identical (bold + a bit larger font than the core text)
+* [x] For all callouts: the title font should be identical (bold + a bit larger font than the core text)
 * Line 1 cover slide (41) --> use the Line 2 format (slide 50)
 * slide 57: use Calls and partnerships targeted panel for ERC and EU misison soil (just like in slide 49)
 * merge slides 68 and 69. 
 * slide 61: rebuild each eleement (axes, callouts, lgend, labels) with the correct colormap. Keep each element individual as I want to add animations
 * for network slides. Add a logo of each instituation within the corresponding callout (tiny logo) that you can fetch from internet.
 * for the slides: objectives of future lines of investigacion: remove the how I will respond. Try to merge with the next slides i.e put the objectives before the problem/method/question. Maybe as a header instead of L2.2 L*... 
-* slide 29, 30, 31, 32 33,34,35: simplify shorten text!
+* [x] slide 29, 30, 31, 32 33,34,35: simplify shorten text!
 * somehow merge slide 44 with slide 45
 
  
