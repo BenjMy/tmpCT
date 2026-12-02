@@ -44,3 +44,7 @@
 * [x] slide 58 (now 59): SPAC coupling redrawn; pyTSEB and pyCATHY defined, open source, main contributor noted
 * [ ] to fill by user: photos/logos (Paulus, Utah State, ILVO, Sorbonne/CNRS, ULiège, Uni Bremen), annex figure placeholders, Kessouri et al. reference details, EDL-vs-microbes reference
 * [ ] method names still explicit in slides 29–32 (early-career results, left on purpose)
+
+- [x] Line 4: new slide "From low to strong coupling" (calibrate / couple / assimilate)
+- [x] EDL annex rebuilt: surface charge, CEC and SOM (MAOM)
+- [x] Closing slide, petrophysics annex slides, pyTSEB/pyCATHY annex
