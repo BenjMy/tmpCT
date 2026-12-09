@@ -62,3 +62,51 @@ And remove take home message too: Take-home: an international path (France, Ital
 
 - Slide 29, duplicate: I want to add Transfer to private sector Withdrawn Not funded Milestone in a second time (to create somhow an animation)
 
+
+
+
+what is k1 and k₂ in slide 11?
+
+slide 48: Wu, H., et al. (2026). Organic carbon content increases the abundance of small and large pores depending on
+soil texture. Geoderma.
+its not clear the colorscale is Organic Carbon Content ... make it clearer!
+instead of Authors observed said: Our hypothesis:
+
+slide 52: add me as coauthor too
+Carrera et al. 2026, Near Surface Geoscience (EAGE)
+
+slide 53: remove: Right: Fülöp, O., Nunan, N., Gueye, M. & Jougnot, D. (2026). Electrical conductivity measurements as
+proxies for diffusion-limited microbial activity in soils. SOIL 12, 703–714 (paper reviewed by B. Mary). But create a new slide in the annex to talk about it
+
+Slide 54:
+Complex conductivity model equation (Cole–
+Cole): place it into the callout Inversion and petrophysical
+model direcrly 
+same for Spatial maps of
+microbial activity
+add the two images into the callout directly (Large scale (landscape): large area, coarse
+resolution and Small scale (plot): small area, fine resolution)
+
+I added Logo Uni
+Bremen to the repo
+
+for all slide line of research cover place 🌱 Strategies addressed first (on top of 🏛️ Policy framework and 🤝 Policy support)
+
+some slide title are in bold some not ... put all bold no?
+
+- sldie 43: recall stretegies icons as well here
+
+- Slide 39 wxplain each acronyms; NEE, NPP, GPP etc...
+
+- Slide 46 remove: Stativ chamber and Self potential callouts; Also remove gas exhcnage from (integrated SOM dataset); on the same slide rephrase title: i dont want to have any gas aspect consideration in the title. 
+In this slide add a legend to the image (EEAZ biochar experiemnt in Zaragoza + SImoes Mota ref)
+
+
+- Slide 47: duplicate I want the New pathway (geophysics) to appear as an animation. (you can be inspire like in slide 46)
+
+- Slide 69: remove "SOC pools rarely"
+
+ 
+
+
+
