@@ -1,3 +1,13 @@
+
+
+SECRETARIA: Helena Gómez Macpherson
+VOCALES:
+María Teresa Dominguez Núñez
+Marta Benito Capa
+Ramón Isla Climente
+Lucía Cox
+Rafael Villar Montero
+
 # Órgano de Selección n.º 47
 **«Sistemas de producción, agronomía y agua»**
 
